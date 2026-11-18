@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Karmma &amp; Kocktails &middot; Website designs</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- PREVIEW ONLY: remove before launch -->
+<meta name="description" content="Nine website design options for Karmma &amp; Kocktails in Grapevine and Dallas. Open any design, or flip it between laptop and phone view.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23171310'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23ec6a2c'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#0f0d0b;--bg2:#171310;--surface:#1c1713;--text:#f4ede2;--muted:#b8ab99;--accent:#ec6a2c;--brass:#d9a441;--line:#312a22;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}img{max-width:100%}
+.skip{position:absolute;left:-999px;top:8px;background:var(--brass);color:#111;padding:8px 14px;border-radius:8px;z-index:20}.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.top{position:sticky;top:0;z-index:10;background:rgb(15 13 11/.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:60px;gap:16px}
+.brand{font:700 1.02rem Georgia,serif;letter-spacing:.02em;text-decoration:none;display:flex;align-items:center;gap:10px;min-height:44px}
+.brand i{width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffb27a,var(--accent) 55%,#8a3a12);display:block}
+.top nav{display:flex;gap:6px}.top nav a{text-decoration:none;color:var(--muted);padding:0 14px;display:inline-flex;align-items:center;min-height:44px;border-radius:99px;font-size:.92rem}.top nav a:hover{color:var(--text);background:var(--surface)}
+.hero{position:relative;overflow:hidden;padding:84px 0 54px}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto -10%;height:120%;background:radial-gradient(60% 50% at 78% 12%,rgb(236 106 44/.20),transparent 70%),radial-gradient(50% 45% at 12% 0%,rgb(217 164 65/.14),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative}
+.eyebrow{display:inline-flex;gap:10px;align-items:center;color:var(--accent);letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;font-weight:700;margin:0}
+.eyebrow::before{content:"";width:34px;height:2px;background:var(--accent)}
+h1{font:600 clamp(2.4rem,7vw,5rem)/1.02 Georgia,"Times New Roman",serif;margin:.35em 0 .3em;max-width:16ch;letter-spacing:-.01em}
+h1 em{font-style:italic;color:var(--accent)}
+.lede{color:var(--muted);max-width:62ch;font-size:1.12rem;margin:0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 0}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:99px;text-decoration:none;font-weight:700;border:1px solid var(--line)}
+.btn--p{background:var(--accent);color:#1a0d05;border-color:var(--accent)}.btn--p:hover{background:#ff7f3d}
+.btn--g:hover{background:var(--surface)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:52px 0 0;padding:0;list-style:none}
+.stats li{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.stats b{display:block;font:600 2.1rem/1 Georgia,serif;color:var(--brass)}.stats span{color:var(--muted);font-size:.9rem}
+.sec{padding:48px 0 8px}
+.sec h2{font:600 clamp(1.7rem,4vw,2.5rem)/1.1 Georgia,serif;margin:.2em 0 .25em}
+.sec p.sub{color:var(--muted);margin:0 0 6px;max-width:64ch}
+.grid{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr))}
+.card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:transform .3s,border-color .3s,box-shadow .3s}
+.card:hover,.card:focus-within{transform:translateY(-5px);border-color:var(--accent);box-shadow:0 18px 40px rgb(0 0 0/.45)}
+.card>a{display:flex;flex-direction:column;flex:1;text-decoration:none}
+.acts{display:flex;gap:8px;padding:0 20px 18px}
+.acts a{flex:1;text-align:center;text-decoration:none;font-size:.88rem;font-weight:600;padding:0 10px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:99px;color:var(--text)}
+.acts a:hover{border-color:var(--accent);background:rgb(236 106 44/.10)}
+.shot{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;background:#000}
+.shot .d{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .6s}
+.card:hover .shot .d{transform:scale(1.04)}
+.shot .m{position:absolute;right:14px;bottom:-26px;width:21%;border-radius:14px;border:3px solid #0b0907;box-shadow:0 10px 26px rgb(0 0 0/.6);transition:transform .4s;height:auto;aspect-ratio:312/675;object-fit:cover}
+.card:hover .shot .m{transform:translateY(-14px)}
+.body{display:flex;flex-direction:column;gap:2px;padding:18px 20px 20px;flex:1}
+.kind{color:var(--accent);font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.name{font:600 1.5rem/1.2 Georgia,serif;margin:.15em 0 .2em}
+.line{color:var(--muted);font-size:.95rem;flex:1}
+.foot{display:flex;align-items:center;justify-content:space-between;margin-top:16px}
+.chips{display:flex}.chips i{width:22px;height:22px;border-radius:50%;border:2px solid var(--surface);margin-right:-7px;display:block}
+.go{font-weight:700;font-size:.92rem}.go b{display:inline-block;transition:transform .25s}.card:hover .go b{transform:translateX(5px)}
+.compare{margin:56px 0 0;padding:28px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(180deg,var(--surface),var(--bg2));display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.compare h2{font:600 1.5rem Georgia,serif;margin:0 0 4px}.compare p{margin:0;color:var(--muted)}
+.note{margin:26px 0 0;color:var(--muted);font-size:.92rem;max-width:80ch}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 56px;color:var(--muted);font-size:.9rem}
+@media (max-width:640px){.hero{padding-top:54px}.top nav a{padding:0 9px;font-size:.86rem}.shot .m{width:24%}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<a class="skip" href="#designs">Skip to the designs</a>
+<header class="top"><div class="wrap"><a class="brand" href="#top"><i></i>Karmma &amp; Kocktails</a>
+<nav aria-label="Sections"><a href="#designs">Designs</a><a href="compare.html">Compare</a></nav></div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+<p class="eyebrow">Website designs &middot; Grapevine and Dallas</p>
+<h1>Nine ways to show <em>both</em> kitchens.</h1>
+<p class="lede">One restaurant, two locations, nine design options. Every design carries the same menus, prices, hours and ordering links, so you choose by look and feel. Open any card, or flip a design between laptop and phone view.</p>
+<div class="cta"><a class="btn btn--p" href="#designs">See the designs</a><a class="btn btn--g" href="compare.html?design=ember-classic&amp;view=phone">Try phone view</a><a class="btn btn--g" href="compare.html?view=compare&amp;page=index">All nine on a phone</a></div>
+<ul class="stats" aria-label="At a glance"><li><b>9</b><span>design options</span></li><li><b>2</b><span>locations, each with its own menu and hours</span></li><li><b>6</b><span>pages in every design</span></li><li><b>2</b><span>taps from any page to ordering</span></li></ul>
+</div></section>
+<div class="wrap" id="designs">
+<section class="sec" style="padding-top:34px"><p class="eyebrow">Choose a look</p><h2>The designs</h2><p class="sub">Each card opens the full site. The small phone on each card is the real mobile layout.</p>
+<ul class="grid">
+<li class="card"><a href="ember-classic/index.html" aria-labelledby="t-karmma-kocktails">
+<span class="shot"><img class="d" src="hub/thumbs/karmma-kocktails-d.jpg" alt="" width="960" height="600" loading="lazy" decoding="async"><img class="m" src="hub/thumbs/karmma-kocktails-m.jpg" alt="" width="312" height="675" loading="lazy" decoding="async"></span>
+<span class="body"><span class="kind">Design 1 &middot; The original</span><span class="name" id="t-karmma-kocktails">Ember Classic</span><span class="line">Full-bleed bar photo, two location cards side by side, and a card-style menu.</span>
+<span class="foot"><span class="chips" aria-hidden="true"><i style="background:#0d0b0a"></i><i style="background:#ec6a2c"></i><i style="background:#f1e9de"></i></span><span class="go">Open site <b aria-hidden="true">&rarr;</b></span></span></span></a>
+<span class="acts"><a href="compare.html?design=ember-classic&view=laptop" aria-label="Preview Ember Classic on a laptop">Laptop view</a><a href="compare.html?design=ember-classic&view=phone" aria-label="Preview Ember Classic on a phone">Phone view</a></span></li>
+<li class="card"><a href="tandoor-fire/index.html" aria-labelledby="t-tandoor-fire">
+<span class="shot"><img class="d" src="hub/thumbs/tandoor-fire-d.jpg" alt="" width="960" height="600" loading="lazy" decoding="async"><img class="m" src="hub/thumbs/tandoor-fire-m.jpg" alt="" width="312" height="675" loading="lazy" decoding="async"></span>
+<span class="body"><span class="kind">Design 2 &middot; Dish-first and bold</span><span class="name" id="t-tandoor-fire">Tandoor Fire</span><span class="line">Giant type, the thali in a brass ring, plates you scroll sideways, and a printed-style menu.</span>
+<span class="foot"><span class="chips" aria-hidden="true"><i style="background:#0b0908"></i><i style="background:#ec6a2c"></i><i style="background:#d9a441"></i></span><span class="go">Open site <b aria-hidden="true">&rarr;</b></span></span></span></a>
+<span class="acts"><a href="compare.html?design=tandoor-fire&view=laptop" aria-label="Preview Tandoor Fire on a laptop">Laptop view</a><a href="compare.html?design=tandoor-fire&view=phone" aria-label="Preview Tandoor Fire on a phone">Phone view</a></span></li>
+<li class="card"><a href="late-night-bar/index.html" aria-labelledby="t-late-night-bar">
+<span class="shot"><img class="d" src="hub/thumbs/late-night-bar-d.jpg" alt="" width="960" height="600" loading="lazy" decoding="async"><img class="m" src="hub/thumbs/late-night-bar-m.jpg" alt="" width="312" height="675" loading="lazy" decoding="async"></span>
+<span class="body"><span class="kind">Design 3 &middot; Cocktail-first, split screen</span><span class="name" id="t-late-night-bar">Late Night Bar</span><span class="line">A pinned Tonight panel with open-now and happy hour, and a full cocktail card.</span>
+<span class="foot"><span class="chips" aria-hidden="true"><i style="background:#120f0c"></i><i style="background:#d98a4e"></i><i style="background:#b8955a"></i></span><span class="go">Open site <b aria-hidden="true">&rarr;</b></span></span></span></a>
+<span class="acts"><a href="compare.html?design=late-night-bar&view=laptop" aria-label="Preview Late Night Bar on a laptop">Laptop view</a><a href="compare.html?design=late-night-bar&view=phone" aria-label="Preview Late Night Bar on a phone">Phone view</a></span></li>
+<li class="card"><a href="feast-table/index.html" aria-labelledby="t-feast-table">
+<span class="shot"><img class="d" src="hub/thumbs/feast-table-d.jpg" alt="" width="960" height="600" loading="lazy" decoding="async"><img class="m" src="hub/thumbs/feast-table-m.jpg" alt="" width="312" height="675" loading="lazy" decoding="async"></span>
+<span class="body"><span class="kind">Design 4 &middot; Groups and sharing</span><span class="name" id="t-feast-table">The Feast Table</span><span class="line">Brass tones, feast cards from real set meals, and a warm ivory catering section.</span>
+<span class="foot"><span class="chips" aria-hidden="true"><i style="background:#120d08"></i><i style="background:#d9a441"></i><i style="background:#f1e6d2"></i></span><span class="go">Open site <b aria-hidden="true">&rarr;</b></span></span></span></a>
+<span class="acts"><a href="compare.html?design=feast-table&view=laptop" aria-label="Preview The Feast Table on a laptop">Laptop view</a><a href="compare.html?design=feast-table&view=phone" aria-label="Preview The Feast Table on a phone">Phone view</a></span></li>
+<li class="card"><a href="editorial/index.html" aria-labelledby="t-editorial">
+<span class="shot"><img class="d" src="hub/thumbs/editorial-d.jpg" alt="" width="960" height="600" loading="lazy" decoding="async"><img class="m" src="hub/thumbs/editorial-m.jpg" alt="" width="312" height="675" loading="lazy" decoding="async"></span>
+<span class="body"><span class="kind">Design 5 &middot; Magazine style</span><span class="name" id="t-editorial">The Editorial</span><span class="line">A strip of photos, full-screen numbered navigation, and a menu guide in the restaurant&#x27;s own words.</span>
+<span class="foot"><span class="chips" aria-hidden="true"><i style="background:#120f0c"></i><i style="background:#ede6d8"></i><i style="background:#e8742c"></i></span><span class="go">Open site <b aria-hidden="true">&rarr;</b></span></span></span></a>
+<span class="acts"><a href="compare.html?design=editorial&view=laptop" aria-label="Preview The Editorial on a laptop">Laptop view</a><a href="compare.html?design=editorial&view=phone" aria-label="Preview The Editorial on a phone">Phone view</a></span></li>
+<li class="card"><a href="two-kitchens/index.html" aria-labelledby="t-two-kitchens">
+<span class="shot"><img class="d" src="hub/thumbs/two-kitchens-d.jpg" alt="" width="960" height="600" loading="lazy" decoding="async"><img class="m" src="hub/thumbs/two-kitchens-m.jpg" alt="" width="312" height="675" loading="lazy" decoding="async"></span>
+<span class="body"><span class="kind">Design 6 &middot; Location first</span><span class="name" id="t-two-kitchens">Two Kitchens</span><span class="line">A 50/50 split to choose Grapevine or Dallas, a find-my-nearest button, and a remembered choice.</span>
+<span class="foot"><span class="chips" aria-hidden="true"><i style="background:#120f0c"></i><i style="background:#e8742c"></i><i style="background:#b8955a"></i></span><span class="go">Open site <b aria-hidden="true">&rarr;</b></span></span></span></a>
+<span class="acts"><a href="compare.html?design=two-kitchens&view=laptop" aria-label="Preview Two Kitchens on a laptop">Laptop view</a><a href="compare.html?design=two-kitchens&view=phone" aria-label="Preview Two Kitchens on a phone">Phone view</a></span></li>
+<li class="card"><a href="bar-card/index.html" aria-labelledby="t-bar-card">
+<span class="shot"><img class="d" src="hub/thumbs/bar-card-d.jpg" alt="" width="960" height="600" loading="lazy" decoding="async"><img class="m" src="hub/thumbs/bar-card-m.jpg" alt="" width="312" height="675" loading="lazy" decoding="async"></span>
+<span class="body"><span class="kind">Design 7 &middot; Foil-stamped menu card</span><span class="name" id="t-bar-card">The Bar Card</span><span class="line">One centred card column, brass patterns, cocktails with dotted price lines, and a happy-hour board.</span>
+<span class="foot"><span class="chips" aria-hidden="true"><i style="background:#120f0c"></i><i style="background:#b8955a"></i><i style="background:#e8742c"></i></span><span class="go">Open site <b aria-hidden="true">&rarr;</b></span></span></span></a>
+<span class="acts"><a href="compare.html?design=bar-card&view=laptop" aria-label="Preview The Bar Card on a laptop">Laptop view</a><a href="compare.html?design=bar-card&view=phone" aria-label="Preview The Bar Card on a phone">Phone view</a></span></li>
+<li class="card"><a href="night-service/index.html" aria-labelledby="t-night-service">
+<span class="shot"><img class="d" src="hub/thumbs/night-service-d.jpg" alt="" width="960" height="600" loading="lazy" decoding="async"><img class="m" src="hub/thumbs/night-service-m.jpg" alt="" width="312" height="675" loading="lazy" decoding="async"></span>
+<span class="body"><span class="kind">Design 8 &middot; Live and order-first</span><span class="name" id="t-night-service">Night Service</span><span class="line">A live service board for both restaurants, open-now and happy hour, and every order option one tap away.</span>
+<span class="foot"><span class="chips" aria-hidden="true"><i style="background:#120f0c"></i><i style="background:#e8742c"></i><i style="background:#b8955a"></i></span><span class="go">Open site <b aria-hidden="true">&rarr;</b></span></span></span></a>
+<span class="acts"><a href="compare.html?design=night-service&view=laptop" aria-label="Preview Night Service on a laptop">Laptop view</a><a href="compare.html?design=night-service&view=phone" aria-label="Preview Night Service on a phone">Phone view</a></span></li>
+<li class="card"><a href="ember-house/index.html" aria-labelledby="t-ember-house">
+<span class="shot"><img class="d" src="hub/thumbs/ember-house-d.jpg" alt="" width="960" height="600" loading="lazy" decoding="async"><img class="m" src="hub/thumbs/ember-house-m.jpg" alt="" width="312" height="675" loading="lazy" decoding="async"></span>
+<span class="body"><span class="kind">Design 9 &middot; Cinematic and editorial</span><span class="name" id="t-ember-house">Ember House</span><span class="line">A photo strip, a choose-your-kitchen bar under the headline, full-screen index menu and a framed bar card.</span>
+<span class="foot"><span class="chips" aria-hidden="true"><i style="background:#120f0c"></i><i style="background:#e8742c"></i><i style="background:#ede6d8"></i></span><span class="go">Open site <b aria-hidden="true">&rarr;</b></span></span></span></a>
+<span class="acts"><a href="compare.html?design=ember-house&view=laptop" aria-label="Preview Ember House on a laptop">Laptop view</a><a href="compare.html?design=ember-house&view=phone" aria-label="Preview Ember House on a phone">Phone view</a></span></li>
+</ul></section>
+<section class="compare" aria-labelledby="cmp"><div><h2 id="cmp">Compare side by side</h2><p>Pick a page, then see all nine designs next to each other on a phone, or switch one design between laptop, tablet and phone.</p></div><a class="btn btn--p" href="compare.html?view=compare&amp;page=menu">Compare the menu page</a></section>
+<p class="note">These are design options. Items shown as [placeholders] are details the restaurant still needs to confirm. Online ordering and payment happen on each location's own ordering page.</p>
+</div>
+</main>
+<footer><div class="wrap"><p>&copy; Karmma &amp; Kocktails &middot; design options</p></div></footer>
+</body></html>

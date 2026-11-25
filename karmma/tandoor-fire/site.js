@@ -144,6 +144,7 @@
       el.innerHTML = links.length ? 'Also on ' + links.join(' · ') : ''; el.hidden = !links.length;
     });
     within(root, '[data-g="instagram"]').forEach(function (el) { el.setAttribute('href', KK.instagram); });
+    if (KK.youtube) within(root, '[data-g="youtube"]').forEach(function (el) { el.setAttribute('href', KK.youtube); });
     within(root, '[data-email]').forEach(function (el) {
       if (KK.email) { el.innerHTML = ''; var a = document.createElement('a'); a.href = 'mailto:' + KK.email; a.textContent = KK.email; el.appendChild(a); }
     });

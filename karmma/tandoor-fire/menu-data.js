@@ -154,7 +154,7 @@
     { id: 'nonveg-appetizers', t: 'Non-Vegetarian Appetizers', items: [
       I('Nitro', [['Chicken', 12.99], ['Shrimp', 14.99]]),
       I('Mustang Chicken', 12.99),
-      I('Gunpowder Chicken', [['[label]', 12.99], ['[label]', 13.99]], 'Crispy chicken in explosive spices. [price options: client to confirm]'),
+      I('Gunpowder Chicken', 12.99, 'Crispy chicken in explosive spices. [price: client to confirm]'),
       I('Chicken Lollipop (5 pcs)', 13.99),
       I('Chicken 65', 12.99, '', 0, 'chicken-65'),
       I('Chicken Chilli', 12.99),

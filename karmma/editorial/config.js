@@ -10,6 +10,7 @@ window.KK = {
   alternateName: 'Karma & Kocktails',   // the Google listings use this spelling; keep both findable
   tagline: 'Nepali & Indian Restaurant & Bar',
   instagram: 'https://www.instagram.com/karmma_and_kocktails/',
+  youtube: 'https://www.youtube.com/@karmmakocktails',   // linked from both Instagram bios; channel checked 2026-11-25
   email: '',                       // [email: client to supply] e.g. 'hello@example.com'
   timeZone: 'America/Chicago',
   analytics: { endpoint: '' },
@@ -68,9 +69,9 @@ window.KK = {
       deliveryApps: { doordash: '', ubereats: '', grubhub: '' },
       reserveUrl: 'https://www.google.com/maps/reserve/v/dine/c/3GkXYd-I7G0?hl=en-US',
       directionsUrl: 'https://maps.app.goo.gl/ALyZLgiMujUwfLEb9',
-      instagram: 'https://www.instagram.com/karma_kocktails_dallas/',   // printed on the Dallas menu: [verify]
-      instagramHandle: '@karma_kocktails_dallas', instagramVerify: true,
-      facebookName: 'Karma & Kocktails Dallas', facebook: '',         // as printed; link: client to supply [verify]
+      instagram: 'https://www.instagram.com/karma_kocktails_dallas/',   // printed on the Dallas menu; verified 2026-11-25 (profile bio phone matches)
+      instagramHandle: '@karma_kocktails_dallas', instagramVerify: false,
+      facebookName: 'Karma & Kocktails Dallas', facebook: '',         // as printed; no confirmed page: [Facebook link: client to supply]
       page: 'dallas.html',
       hours: [
         ['12:00', '24:00'],

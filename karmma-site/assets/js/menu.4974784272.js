@@ -214,6 +214,24 @@
     spy();
   }
 
-  function start() { if (!printPage()) menuPage(); }
+  /* ---------------------------------------------------------------- /menu/ (G3) */
+  /* With a chosen restaurant (html[data-kk-loc]) the chooser page forwards to that menu; without a
+     choice (or without scripts) the two links are the page. A choice made in the gateway dialog on
+     this page (document event kk:loc) forwards too. */
+  function choosePage() {
+    var box = document.querySelector('[data-menu-choose]');
+    if (!box) return false;
+    function go(k) {
+      if (!k) return;
+      each(box.querySelectorAll('a[data-menu-choose-loc]'), function (a) {
+        if (a.getAttribute('data-menu-choose-loc') === k) window.location.replace(a.getAttribute('href'));
+      });
+    }
+    go(document.documentElement.getAttribute('data-kk-loc'));
+    document.addEventListener('kk:loc', function (e) { go(e.detail || document.documentElement.getAttribute('data-kk-loc')); });
+    return true;
+  }
+
+  function start() { if (!choosePage() && !printPage()) menuPage(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();

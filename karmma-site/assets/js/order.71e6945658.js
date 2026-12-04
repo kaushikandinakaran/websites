@@ -1,6 +1,6 @@
 /* Order page (W4, BUILD-PLAN 8). The page works fully without this file: build.py writes one card per
    location, each with its direct Toast link from the order partial.
-   This file ONLY remembers the last chosen location (localStorage 'kk-loc' via window.KKStore, the same
+   This file ONLY remembers the last chosen location (sessionStorage 'kk-loc' via window.KKStore, the same
    key site.js sets on a location page) and moves that card to the top of the list.
    It never builds, reads or changes a URL, never adds steps, and never touches the status lines
    (status.js owns those; window.KKStatus is an object since W1a and is not used here).
@@ -13,7 +13,7 @@
 (function () {
   'use strict';
   var KEY = 'kk-loc';
-  function read(k) { try { return window.localStorage.getItem(k || KEY); } catch (e) { return null; } }
+  function read(k) { try { return window.sessionStorage.getItem(k || KEY); } catch (e) { return null; } }
 
   /* Step 1: before the list is parsed. Only a plain location key is written (letters, digits, dashes). */
   var early = read();
@@ -24,7 +24,7 @@
     var list = document.querySelector('[data-order-list]'); if (!list) return;
     var store = window.KKStore || {
       get: function (k) { return read(k); },   /* W7c: uses its key argument, like window.KKStore.get */
-      set: function (k, v) { try { window.localStorage.setItem(k, v); } catch (e) { /* storage blocked */ } }
+      set: function (k, v) { try { window.sessionStorage.setItem(k, v); } catch (e) { /* storage blocked */ } }
     };
     var cards = Array.prototype.slice.call(list.children);
     var keys = cards.map(function (c) { return c.getAttribute('data-loc'); });

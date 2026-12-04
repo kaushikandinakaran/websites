@@ -102,6 +102,16 @@
       if (q) form.querySelectorAll('input[name="location"]').forEach(function (r) { if (r.value === q) r.checked = true; });
     } catch (e) { /* ignore */ }
 
+    /* G3: the chosen restaurant (html[data-kk-loc], set by the early head script or the gateway) is the
+       recipient; the location choice is hidden by CSS (.kk-no-loc) and preselected here. */
+    function pickChosen() {
+      var k = document.documentElement.getAttribute('data-kk-loc');
+      if (!k) return;
+      form.querySelectorAll('input[name="location"]').forEach(function (r) { r.checked = r.value === k; });
+    }
+    pickChosen();
+    document.addEventListener('kk:loc', pickChosen);
+
     function values() {
       var f = form.elements;
       var loc = form.querySelector('input[name="location"]:checked');

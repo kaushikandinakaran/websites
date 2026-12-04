@@ -40,13 +40,11 @@ window.KK_DATA = {
    "specialDays": [],
    "happyHour": {
     "days": [
-     "sun",
      "mon",
      "tue",
      "wed",
      "thu",
-     "fri",
-     "sat"
+     "fri"
     ],
     "from": 960,
     "to": 1140,
